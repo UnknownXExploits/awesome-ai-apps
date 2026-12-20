@@ -35,6 +35,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Grok](https://grok.com/)**: xAI's conversational AI with real-time access to X data and a witty style.
 - **[Kimi](https://kimi.moonshot.cn/)**: Moonshot AI's chatbot with an ultra-long context window for document analysis.
 - **[Le Chat](https://chat.mistral.ai/)**: Mistral's chatbot for general assistance and coding.
+- **[Lyncis](https://lyncis.app/)**: A Chinese take on MBTI that finds your I Ching hexagram from your birthday, with an AI guide to talk it through.
 - **[Meta AI](https://www.meta.ai/)**: Meta's assistant built into Facebook, Instagram, and WhatsApp.
 - **[Okroh](https://okroh.com/)**: Private AI chat app for Mac and Windows that keeps chats and memory encrypted on your computer and works with Claude, GPT and other models.
 - **[Poe](https://poe.com/)**: Quora's aggregator for accessing and comparing multiple AI models in one place.

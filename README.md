@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 163 AI apps across 11 categories**
+**Total: 164 AI apps across 11 categories**
 
 ## Contents
 
@@ -150,6 +150,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 
 ## AI Audio & Voice
 
+- **[60db](https://60db.ai/)**: Voice AI API with streaming text to speech in 30 languages, real-time speech to text and voice cloning for voice agents.
 - **[Adobe Podcast](https://podcast.adobe.com/)**: AI tools like Enhance Speech that make recordings sound professional.
 - **[AssemblyAI](https://www.assemblyai.com/)**: Developer API for speech-to-text and speech understanding.
 - **[Deepgram](https://deepgram.com/)**: Speech recognition and voice AI for transcription and voice agents.
